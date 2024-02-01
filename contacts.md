@@ -6,7 +6,7 @@
 
 Если у вас есть вопросы, предложения или вы хотите обсудить проектные задачи, свяжитесь со мной напрямую:
 
-- **Telegram:** [@YaroslavEsin](https://t.me/YaroslavEsin)
+- **Telegram:** [@YaroslavEvg](https://t.me/YaroslavEvg)
 
 ## Электронная почта
 
